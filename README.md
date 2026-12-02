@@ -50,3 +50,16 @@ tests              golden datasets and invariant checks
 KofBank is free and open-source software licensed under the **GNU General Public License v3.0 (GPLv3)**.
 
 See the `LICENSE` file for the complete license terms.
+
+<!-- DECODEIQ_MCP_CTA_START -->
+---
+
+## Deploy Cobol.IQ on AWS Marketplace (100% Air-Gapped Container)
+
+Run the same deterministic **CodeTruth & MCP Engine** (52 tools, Streamable HTTP `0.0.0.0:8000/mcp` + CLI, zero telemetry, non-root Linux container) directly inside your private AWS VPC (Amazon ECS, EKS, Fargate, or self-managed Kubernetes):
+
+- **AWS Marketplace Listing (Live):** [Cobol.IQ - COBOL & Mainframe MCP Engine for AI Agents and Humans](https://aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4)
+- **Pricing:** `$1,000/month` flat subscription (unlimited usage, SCMP Standard Contract, billed directly on your AWS invoice — zero sales calls required)
+- **Compatible AI Agents:** Amazon Bedrock, Amazon Q Developer, Claude Code, Cursor, VS Code
+- **Docs & Enterprise Inquiries:** [coboliq.com](https://coboliq.com) | `sales@coboliq.com` | [AWS Seller Profile](https://aws.amazon.com/marketplace/seller-profile?id=seller-iwwiy7ilmdwok)
+<!-- DECODEIQ_MCP_CTA_END -->
